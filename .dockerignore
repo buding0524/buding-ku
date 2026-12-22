@@ -1,0 +1,8 @@
+node_modules/
+coverage/
+.git/
+.vscode/
+.doc-build/
+.npm-cache/
+*.log
+*.pdf

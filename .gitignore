@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Test and tool output
+coverage/
+dist/
+*.log
+
+# Local environment files
+.env
+.env.*
+!.env.example
+.npm-cache/
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
