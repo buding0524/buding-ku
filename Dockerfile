@@ -1,5 +1,3 @@
-# syntax=docker/dockerfile:1
-
 # Use the official Node.js 24 image, which includes git for cloning the
 # submitted public repository. Node 24 matches the runtime tested locally.
 FROM public.ecr.aws/docker/library/node:24
